@@ -1,0 +1,23 @@
+{
+	"font-name": "8-bit Operator+",
+	"font-size": 40,
+	"customize-user": false,
+	"max-width": 10000,
+	"localized-show-usernames": true,
+	"smooth-enter": true,
+	"hide-prefixes": [],
+	"expire-messages": false,
+	"hide-time": 80,
+	"multi-emote-size": 1,
+	"single-emote-size": 1,
+	"font-weight": 700,
+	"message-color": "#969696",
+	"gap": 6,
+	"padding-vertical": 0,
+	"badge-size": 1,
+	"hide-clipping": false,
+	"max-lines": 20,
+	"use-dynamic-emote-sizing": false,
+	"pronouns-display": "lowercase",
+	"plurality-support": true
+}
